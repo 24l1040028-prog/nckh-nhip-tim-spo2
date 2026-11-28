@@ -2,9 +2,9 @@
 
 Đề tài nghiên cứu khoa học sinh viên — Khoa Cơ khí và Công nghệ, Trường Đại học Nông Lâm, Đại học Huế, 2026.
 
-Thiết bị đeo ở cổ tay. Người dùng đặt đầu ngón tay của bàn tay kia lên cảm biến MAX30102 để đo **nhịp tim** và **SpO₂** theo yêu cầu. Kết quả hiển thị trên OLED, còi cảnh báo khi giá trị vượt ngưỡng nguy hiểm liên tục 5 s. Toàn bộ xử lý tín hiệu chạy **thời gian thực trên vi điều khiển**, không cần máy tính.
+Người dùng đặt đầu ngón tay của bàn tay kia lên cảm biến MAX30102 để đo **nhịp tim** và **SpO₂** theo yêu cầu. Kết quả hiển thị trên OLED, còi cảnh báo khi giá trị vượt ngưỡng nguy hiểm liên tục 5 s. Toàn bộ xử lý tín hiệu chạy **thời gian thực trên vi điều khiển**, không cần máy tính.
 
-> **Giới hạn sử dụng.** Đây là thiết bị nghiên cứu, **không phải thiết bị y tế**. SpO₂ chỉ là chỉ số xu hướng: hệ số A hiệu chỉnh trên 5 người khỏe mạnh, hệ số B lấy từ tài liệu, chưa kiểm chứng ở vùng SpO₂ thấp. Thiết bị chỉ đo đúng khi **ngồi yên**.
+> **Giới hạn sử dụng.** Đây là thiết bị nghiên cứu, **không phải thiết bị y tế**. SpO₂ chỉ là chỉ số xu hướng: hệ số A hiệu chỉnh trên 7 người khỏe mạnh, hệ số B lấy từ tài liệu, chưa kiểm chứng ở vùng SpO₂ thấp. Thiết bị chỉ đo đúng khi **ngồi yên**.
 
 ## 1. Mô tả kỹ thuật
 
