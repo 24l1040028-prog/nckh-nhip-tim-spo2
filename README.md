@@ -1,4 +1,4 @@
-# Firmware thiết bị đo nhịp tim và SpO₂ đeo cổ tay
+# Firmware thiết bị đo nhịp tim và SpO₂ đeo tay
 
 Đề tài nghiên cứu khoa học sinh viên — Khoa Cơ khí và Công nghệ, Trường Đại học Nông Lâm, Đại học Huế, 2026.
 
